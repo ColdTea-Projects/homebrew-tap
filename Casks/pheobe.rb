@@ -7,8 +7,6 @@ cask "pheobe" do
   desc "Pixel-art cat that lives at the bottom of your screen"
   homepage "https://github.com/ColdTea-Projects/pheobe"
 
-  depends_on macos: ">= :catalina"
-
   app "Pheobe.app"
 
   # The app is open source but not notarized by Apple (that needs a paid account),
