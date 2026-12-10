@@ -1,6 +1,6 @@
 cask "pheobe" do
-  version "1.1.0"
-  sha256 "a37c4262d863b09a8950dcb1bedb08c9103174a40e44708e52d5f03ea43fd606"
+  version "1.2.0"
+  sha256 "444951f56e736a888f1287d32941c8f06beb14959cc849ed5056f8ecba2dbb34"
 
   url "https://github.com/ColdTea-Projects/pheobe/releases/download/v#{version}/Pheobe_#{version}_universal.dmg"
   name "Pheobe"
